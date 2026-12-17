@@ -73,6 +73,29 @@ The sprint presentations also credit Ryan.
 
 See the [project plan](Activities_Web_App_Project_Plan.docx) for the original scope and roadmap.
 
+## Reflections
+
+### What the team learned
+
+- How to use a local PostgreSQL database.
+- How to use AI to speed up development.
+- How to validate AI output.
+- How to use APIs to request and receive information.
+
+### What can be improved
+
+- Improve the user interface.
+- More optimized feed system when the whole page doesn't have to load every entry
+- The ability for student to bookmark activities
+- Notify attendees when an event changes
+
+### Future plans for this project
+
+- Deploy the app on a web service.
+- Host our own DNS.
+- Do some light marketing to BYU–Idaho students.
+- Migrate database to a cloud service
+
 ## Google Maps
 
 The **Map** link in the campus feed opens all activities with saved pins.
